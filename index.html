@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08152d">
+  <title>Sama’s Little Christmas Wonderland</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sky-glow glow-one"></div>
+  <div class="sky-glow glow-two"></div>
+  <div class="winter-forest" aria-hidden="true">
+    <div class="forest-mist"></div>
+    <div class="tree-line far-trees"></div>
+    <div class="tree-line mid-trees"></div>
+    <div class="tree-line near-trees"></div>
+  </div>
+  <div id="snowfall" class="snowfall" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Christmas calendar home">
+        <span class="brand-star">✧</span> SAMA’S WINTER MAGIC
+      </a>
+      <audio id="backgroundMusic" src="jingle-bell-rock.mp3" preload="none" loop></audio>
+      <div class="topbar-actions">
+        <span class="topbar-note"><span class="status-dot"></span> Made with love, just for Sama</span>
+        <button id="musicToggle" class="music-toggle" type="button" aria-pressed="false">
+          <span class="music-icon">♫</span><span id="musicLabel">MUSIC OFF</span>
+        </button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span>✦</span> A LITTLE WORLD MADE JUST FOR YOU <span>✦</span></div>
+      <img class="sama-logo" src="sama-logo.webp" alt="Sama — a special Christmas surprise" />
+      <h1>Your Christmas<br><em>Wonderland</em></h1>
+      <p class="hero-copy sama-dedication">Sama, this little winter world is made just for you.<br class="desktop-break"> 24 little surprises for someone who makes life brighter. ♡</p>
+      <div class="hero-divider"><span>❄</span></div>
+      <p class="instruction">A little something special, with love — from John</p>
+    </section>
+
+    <section class="calendar-section" aria-label="Christmas advent calendar">
+      <div class="calendar-heading">
+        <span class="heading-line"></span>
+        <span>SAMA’S LITTLE ADVENT CALENDAR</span>
+        <span class="heading-line"></span>
+      </div>
+      <div class="cabinet princess-cabinet" id="princessCabinet">
+        <div class="cabinet-crown" aria-hidden="true"><span>✦</span><b> S </b><span>✦</span></div>
+        <div class="cabinet-top"><span>✧</span><span class="cabinet-sign">SAMA’S ROYAL CHRISTMAS TREASURES</span><span>✧</span></div>
+        <div class="garland" aria-hidden="true">❧ <i>●</i> ❧ <i>●</i> ❧ <i>●</i> ❧ <i>●</i> ❧</div>
+        <div class="cabinet-interior">
+          <div id="giftGrid" class="gift-grid"></div>
+          <div class="cabinet-doors" id="cabinetDoors" aria-label="Open Sama’s Christmas wardrobe">
+            <button class="wardrobe-door door-left" type="button" aria-label="Open wardrobe"><span class="door-arch"><b>✦</b><i></i></span><span class="door-panel"><b> S </b><small>MAGIC</small></span><span class="door-handle"></span></button>
+            <button class="wardrobe-door door-right" type="button" aria-label="Open wardrobe"><span class="door-arch"><b>❄</b><i></i></span><span class="door-panel"><b> ♡ </b><small>WONDER</small></span><span class="door-handle"></span></button>
+            <span class="door-instruction">CLICK TO OPEN THE MAGIC ✨</span>
+          </div>
+          <div class="cabinet-side-glow" aria-hidden="true"></div>
+          <div class="cabinet-shelf-lights" aria-hidden="true"><i></i><i></i><i></i></div>
+        </div>
+        <div class="cabinet-bottom"><span>❄</span> MADE WITH LOVE FOR SAMA <span>❄</span></div>
+      </div>
+      <p class="calendar-footnote"><span>✧</span> No rules, no dates — open them in any order. <span>✧</span></p>
+    </section>
+
+    <footer class="footer">
+      <span>MADE WITH LOVE FOR SAMA</span>
+      <span class="footer-snow">❄</span>
+      <span>FOR OUR ONE-OF-A-KIND SAMA</span>
+    </footer>
+  </main>
+
+  <div id="messageModal" class="modal gift-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close="true"></div>
+    <section class="gift-reveal-stage" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="close-button" type="button" aria-label="Close message" data-close="true">×</button>
+      <div class="magic-glow" aria-hidden="true"></div>
+      <div id="giftCelebration" class="gift-celebration" aria-hidden="true"></div>
+      <div class="gift-box-scene" aria-hidden="true">
+        <div class="gift-box">
+          <div class="gift-box-lid">
+            <span class="lid-ribbon"></span>
+            <span class="gift-bow bow-left"></span>
+            <span class="gift-bow bow-right"></span>
+            <span class="bow-knot"></span>
+          </div>
+          <div class="gift-box-front">
+            <span class="box-ribbon"></span>
+            <span class="box-ribbon-horizontal"></span>
+            <span class="box-star">✦</span>
+          </div>
+        </div>
+        <div class="gift-spark spark-one">✧</div>
+        <div class="gift-spark spark-two">✦</div>
+        <div class="gift-spark spark-three">✧</div>
+      </div>
+      <article class="message-card letter-paper">
+        <div class="paper-holes" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div class="letter-topline"><span>✧ A NOTE FOR YOU ✧</span><span class="letter-date">DECEMBER 24</span></div>
+        <p id="modalDay" class="modal-day">A LITTLE NOTE</p>
+        <h2 id="modalTitle">A message for you</h2>
+        <div class="message-divider"><span>❦</span></div>
+        <p id="modalMessage" class="modal-message"></p>
+        <p class="modal-signoff">With a little Christmas magic, <span>♡</span></p>
+        <div class="letter-seal" aria-label="John wax seal"><span>J</span><small>JOHN</small></div>
+        <button id="nextGiftButton" class="next-button" type="button">OPEN ANOTHER GIFT <span>↗</span></button>
+      </article>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
